@@ -108,41 +108,6 @@ export default function Home() {
       </nav>
 
       <main className="relative z-10 pt-24">
-        {/* iqshly Button */}
-        <div className="flex justify-center items-center py-6">
-          <button className="px-[13.5rem] py-[6.75rem] md:px-[15.75rem] md:py-[7.875rem] text-[11.25rem] md:text-[13.5rem] font-medium tracking-wide border-[6px] border-white bg-[radial-gradient(circle_at_center,_#FFD700_0%,_#5C0000_50%,_#3D0000_100%)] text-white hover:opacity-90 transition-opacity shadow-[inset_0_0_0_6px_rgb(0,0,0)] font-[var(--font-playfair)]">
-            <span className="inline-flex items-center">
-              ish
-              <svg
-                className="inline-block w-[1em] h-[1.3em] -ml-2 text-white"
-                viewBox="0 -20 100 130"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <g transform="rotate(-45 50 50)">
-                  {/* Complete heart-shaped lowercase q body */}
-                  <path
-                    d="M50 40 C35 30, 20 37, 20 55 C20 70, 50 93, 50 93 C50 93, 80 70, 80 55 C80 37, 65 30, 50 40 Z"
-                    fill="none"
-                    stroke="white"
-                    strokeWidth="6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                  {/* Lowercase q leg/descender - extends down from bottom right and curves right */}
-                  <path
-                    d="M68 93 L70 100 Q72 110, 75 118 Q78 125, 82 130"
-                    fill="none"
-                    stroke="white"
-                    strokeWidth="6.5"
-                    strokeLinecap="round"
-                  />
-                </g>
-              </svg>
-              ly
-            </span>
-          </button>
-        </div>
-
         {/* Carousel Section */}
         <section className="relative w-full h-[60vh] md:h-[70vh] overflow-hidden">
           {carouselImages.length > 0 && (
