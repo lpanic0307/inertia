@@ -81,9 +81,9 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-sunrise text-stone-900">
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-30 bg-black/80 backdrop-blur-md border-b border-white/10">
+      <nav className="fixed top-0 left-0 right-0 z-30 bg-white/40 backdrop-blur-md border-b border-stone-900/10">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link href="/" className="text-xl font-light tracking-wide">
@@ -92,13 +92,13 @@ export default function Home() {
             <div className="flex gap-8">
               <Link
                 href="/"
-                className="text-sm uppercase tracking-wider text-white border-b border-white"
+                className="text-sm uppercase tracking-wider text-stone-900 border-b border-stone-900"
               >
                 Portfolio
               </Link>
               <Link
                 href="/about"
-                className="text-sm uppercase tracking-wider text-gray-400 hover:text-white transition-colors"
+                className="text-sm uppercase tracking-wider text-stone-600 hover:text-stone-900 transition-colors"
               >
                 About
               </Link>
@@ -125,7 +125,6 @@ export default function Home() {
                       alt={`Carousel image ${index + 1}`}
                       fill
                       className="object-cover"
-                      style={{ filter: "grayscale(100%)" }}
                       priority={index === 0}
                     />
                   </div>
@@ -140,8 +139,8 @@ export default function Home() {
                     onClick={() => setCurrentCarouselIndex(index)}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       index === currentCarouselIndex
-                        ? "w-8 bg-white"
-                        : "w-2 bg-white/40 hover:bg-white/60"
+                        ? "w-8 bg-stone-900"
+                        : "w-2 bg-stone-900/40 hover:bg-stone-900/60"
                     }`}
                     aria-label={`Go to slide ${index + 1}`}
                   />
@@ -155,7 +154,7 @@ export default function Home() {
                     (prev) => (prev - 1 + carouselImages.length) % carouselImages.length
                   )
                 }
-                className="absolute left-6 top-1/2 transform -translate-y-1/2 text-white/80 hover:text-white transition-colors z-10"
+                className="absolute left-6 top-1/2 transform -translate-y-1/2 text-stone-900/80 hover:text-stone-900 transition-colors z-10 drop-shadow-sm"
                 aria-label="Previous image"
               >
                 <svg
@@ -176,7 +175,7 @@ export default function Home() {
                 onClick={() =>
                   setCurrentCarouselIndex((prev) => (prev + 1) % carouselImages.length)
                 }
-                className="absolute right-6 top-1/2 transform -translate-y-1/2 text-white/80 hover:text-white transition-colors z-10"
+                className="absolute right-6 top-1/2 transform -translate-y-1/2 text-stone-900/80 hover:text-stone-900 transition-colors z-10 drop-shadow-sm"
                 aria-label="Next image"
               >
                 <svg
@@ -199,7 +198,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="text-center py-20 md:py-32 px-6">
           <div className="flex justify-center mb-8">
-            <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-white/20">
+            <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-stone-900/20 shadow-lg">
               <Image
                 src="/cute cat.jpg"
                 alt="Juhi Patel"
@@ -212,7 +211,7 @@ export default function Home() {
           <h1 className="text-5xl md:text-7xl font-light tracking-tight mb-4">
             Juhi Patel
           </h1>
-          <p className="text-sm md:text-base text-gray-400 uppercase tracking-widest">
+          <p className="text-sm md:text-base text-stone-700 uppercase tracking-widest">
             Photography
           </p>
         </section>
@@ -221,14 +220,14 @@ export default function Home() {
         <section className="px-4 md:px-8 pb-20">
           {loading ? (
             <div className="flex justify-center items-center min-h-[400px]">
-              <div className="text-gray-400">Loading gallery...</div>
+              <div className="text-stone-600">Loading gallery...</div>
             </div>
           ) : (
             <div className="columns-1 md:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4">
               {galleryImages.map((image) => (
                 <div
                   key={image.id}
-                  className="relative break-inside-avoid mb-4 group cursor-pointer overflow-hidden bg-gray-900"
+                  className="relative break-inside-avoid mb-4 group cursor-pointer overflow-hidden bg-stone-900/10 rounded-sm shadow-md"
                   onClick={() => setSelectedImage(image)}
                 >
                   <div className="relative w-full" style={{ aspectRatio: `${image.width}/${image.height}` }}>
@@ -248,7 +247,7 @@ export default function Home() {
         </section>
 
         {/* Footer */}
-        <footer className="text-center py-12 text-gray-500 text-sm">
+        <footer className="text-center py-12 text-stone-700 text-sm">
           <p>© {new Date().getFullYear()} Juhi Patel. All rights reserved.</p>
         </footer>
       </main>

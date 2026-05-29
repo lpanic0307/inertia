@@ -5,9 +5,9 @@ import Link from "next/link";
 
 export default function About() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-sunrise text-stone-900">
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-30 bg-black/80 backdrop-blur-md border-b border-white/10">
+      <nav className="fixed top-0 left-0 right-0 z-30 bg-white/40 backdrop-blur-md border-b border-stone-900/10">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link href="/" className="text-xl font-light tracking-wide">
@@ -16,13 +16,13 @@ export default function About() {
             <div className="flex gap-8">
               <Link
                 href="/"
-                className="text-sm uppercase tracking-wider text-gray-400 hover:text-white transition-colors"
+                className="text-sm uppercase tracking-wider text-stone-600 hover:text-stone-900 transition-colors"
               >
                 Portfolio
               </Link>
               <Link
                 href="/about"
-                className="text-sm uppercase tracking-wider text-white border-b border-white"
+                className="text-sm uppercase tracking-wider text-stone-900 border-b border-stone-900"
               >
                 About
               </Link>
@@ -37,7 +37,7 @@ export default function About() {
           <h1 className="text-4xl md:text-6xl font-light tracking-tight mb-4">
             About
           </h1>
-          <p className="text-sm md:text-base text-gray-400 uppercase tracking-widest">
+          <p className="text-sm md:text-base text-stone-700 uppercase tracking-widest">
             The Story Behind the Lens
           </p>
         </section>
@@ -45,7 +45,7 @@ export default function About() {
         {/* Bio Section */}
         <section className="max-w-4xl mx-auto px-6 pb-20">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-16">
-            <div className="relative w-full aspect-square">
+            <div className="relative w-full aspect-square rounded-sm shadow-lg overflow-hidden">
               <Image
                 src="/cute cat.jpg"
                 alt="Juhi Patel"
@@ -57,7 +57,7 @@ export default function About() {
               <h2 className="text-3xl md:text-4xl font-light tracking-tight">
                 Juhi Patel
               </h2>
-              <div className="space-y-4 text-gray-300 leading-relaxed">
+              <div className="space-y-4 text-stone-800 leading-relaxed">
                 <p>
                   Juhi Patel is a passionate photographer with an eye for capturing the extraordinary 
                   in the ordinary. With over a decade of experience behind the lens, Juhi has developed 
@@ -85,22 +85,22 @@ export default function About() {
           </div>
 
           {/* Additional Info */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-white/10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-stone-900/15">
             <div>
               <h3 className="text-lg font-light mb-3 uppercase tracking-wider">Specialization</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-stone-700 text-sm leading-relaxed">
                 Portraits, Landscapes, Documentary, Street Photography, Event Coverage
               </p>
             </div>
             <div>
               <h3 className="text-lg font-light mb-3 uppercase tracking-wider">Approach</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-stone-700 text-sm leading-relaxed">
                 Natural light photography with a focus on authentic moments and emotional storytelling
               </p>
             </div>
             <div>
               <h3 className="text-lg font-light mb-3 uppercase tracking-wider">Experience</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">
+              <p className="text-stone-700 text-sm leading-relaxed">
                 10+ years of professional photography experience across multiple genres and styles
               </p>
             </div>
@@ -108,7 +108,7 @@ export default function About() {
         </section>
 
         {/* Footer */}
-        <footer className="text-center py-12 text-gray-500 text-sm border-t border-white/10">
+        <footer className="text-center py-12 text-stone-700 text-sm border-t border-stone-900/15">
           <p>© {new Date().getFullYear()} Juhi Patel. All rights reserved.</p>
         </footer>
       </main>

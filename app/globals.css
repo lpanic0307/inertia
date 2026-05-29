@@ -1,8 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff5eb;
+  --foreground: #3d2914;
+  --sunrise-gradient: linear-gradient(
+    180deg,
+    #4a6fa5 0%,
+    #8b6fa8 12%,
+    #d97a6a 28%,
+    #f4a261 48%,
+    #f9c74f 68%,
+    #ffe8c8 88%,
+    #fff5eb 100%
+  );
 }
 
 @theme inline {
@@ -12,17 +22,17 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
+  background: var(--sunrise-gradient);
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+.bg-sunrise {
+  background: var(--sunrise-gradient);
+  background-attachment: fixed;
 }
 
 @keyframes fade-in {
